@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Banco Central de Honduras — 1 rate. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-25 by Banco Central de Honduras — 1 rate. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | HNL | reference | 26.8419 |
+| USD | HNL | reference | 26.8305 |
 
 </details>
 
